@@ -1,4 +1,3 @@
-# Home
 ## Troubleshooting
 
 ### Guile Support
