@@ -1,4 +1,5 @@
 ## Troubleshooting
+For the times when `parinfer-rust-mode` needs your guidance.
 
 ### Guile Support
 
@@ -14,7 +15,7 @@ If you use `vundo` you might occasionally get an error message like:
 Error running timer ‘track-changes--call-signal’: (buffer-read-only #<buffer parinfer-rust-mode.el>)
 ```
 
-This is caused by `vundo` locking the buffer as read-only while you are going through the `undo-tree`. The fix here would be to turn use vundo's hooks to turn parinfer-rust-mode off and on as necessary.
+This is caused by `vundo` locking the buffer as read-only while you are going through the `undo-tree`. The fix here would be to use vundo's hooks to turn parinfer-rust-mode off and on as necessary.
 ```emacs-lisp
 (use-package parinfer-rust-mode
  ;; ...
