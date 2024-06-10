@@ -11,7 +11,6 @@ You can extend to parinfer-rust-treat-command-as using add-to-list as shown belo
 (add-to-list 'parinfer-rust-treat-command-as '(your-command . "indent"))
 ```
 
-
 ### Guile Support
 
 If guile is your flavour of scheme you can override the scheme option in the `parinfer-rust-major-mode-options` `plist` with `parinfer-rust-guile-options`.
@@ -19,7 +18,14 @@ If guile is your flavour of scheme you can override the scheme option in the `pa
 ```emacs-lisp
 (setopt parinfer-rust-major-mode-options (plist-put parinfer-rust-major-mode-options 'scheme-mode 'parinfer-rust-guile-options))
 ```
+Or overwrite the major-mode-options using a .dir-locals-el.
 
+```emacs-lisp
+((scheme-mode . ((parinfer-rust-major-mode-options . (scheme-mode (:lisp-vline-symbols t
+                                                                   :lisp-block-comments t
+                                                                   :guile-block-comments t
+                                                                   :scheme-sexp-comments t))))))
+```
 ### Vundo
 If you use `vundo` you might occasionally get an error message like:
 ```emacs-lisp
